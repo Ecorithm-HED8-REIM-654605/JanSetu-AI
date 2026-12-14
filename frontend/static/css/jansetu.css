@@ -1,0 +1,73 @@
+/* JanSetu AI — Civic Editorial Design System */
+
+:root {
+  --bg-ivory: #f7f5f0;
+  --bg-surface: #ffffff;
+  --border-stone: #e3dfd5;
+  --ink-primary: #18211d;
+  --ink-secondary: #4a5550;
+  --forest-900: #133a2a;
+  --forest-700: #1e6b4b;
+  --river-700: #156570;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  background-color: var(--bg-ivory);
+  color: var(--ink-primary);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Crisp focus outlines for accessibility (GOV.UK / civic standard) */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #1e6b4b;
+  outline-offset: 2px;
+}
+
+/* Leaflet map container with subtle cartographic fallback background */
+.jansetu-leaflet-map {
+  background-color: #ece9e1;
+  background-image:
+    linear-gradient(to right, rgba(19, 58, 42, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(19, 58, 42, 0.06) 1px, transparent 1px);
+  background-size: 32px 32px;
+  z-index: 1;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 8px;
+  border: 1px solid #e3dfd5;
+  box-shadow: 0 10px 25px -5px rgba(19, 58, 42, 0.14);
+}
+
+.leaflet-popup-content {
+  margin: 12px 14px;
+  font-family: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, sans-serif;
+}
+
+.custom-div-pin {
+  background: transparent;
+  border: none;
+}

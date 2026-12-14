@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JanSetu AI — Civic Climate Equity &amp; Urban Nature Restoration</title>
+  <meta name="description" content="JanSetu AI transforms fragmented citizen feedback into transparent, climate-smart urban nature-restoration priorities and participatory budgeting decisions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/vendor/leaflet.css" />
+  <link rel="stylesheet" href="/static/css/jansetu.css?v=2" />
+  <script src="/vendor/tailwindcss.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forest: {
+              950: '#0D261C',
+              900: '#133A2A',
+              800: '#1A4D38',
+              700: '#1E6B4B',
+              100: '#E5EFEA',
+              50: '#F2F7F4'
+            },
+            ivory: {
+              50: '#FAF9F6',
+              100: '#F7F5F0',
+              200: '#EDE9DF',
+              300: '#E3DFD5'
+            },
+            river: {
+              700: '#156570',
+              100: '#E4F1F3'
+            },
+            ochre: {
+              700: '#B45309',
+              100: '#FEF3C7'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans Devanagari"', 'system-ui', '-apple-system', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-ivory-100 text-[#18211D] font-sans antialiased selection:bg-forest-700 selection:text-white">
+  <div id="root"></div>
+
+  <script src="/vendor/react.production.min.js"></script>
+  <script src="/vendor/react-dom.production.min.js"></script>
+  <script src="/vendor/htm.umd.js"></script>
+  <script src="/vendor/leaflet.js"></script>
+  <script type="module" src="/static/js/app.js?v=3"></script>
+</body>
+</html>

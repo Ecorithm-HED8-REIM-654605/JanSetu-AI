@@ -1,0 +1,6 @@
+.certs/
+__pycache__/
+data/session_secret
+data/jansetu*
+data/uploads/
+data/.pytest_cache/
