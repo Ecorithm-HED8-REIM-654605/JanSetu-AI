@@ -224,6 +224,8 @@ def create_app(custom_settings: Settings | None = None) -> FastAPI:
         return {
             "status": "ok",
             "database_mode": db.backend_name,
+            "database_url_configured": db.database_url_configured,
+            "postgres_driver_available": db.postgres_driver_available,
             "ai_mode": "live_gemini" if settings.gemini_api_key else "deterministic_demo",
             "whisper_configured": bool(settings.openai_api_key),
         }
