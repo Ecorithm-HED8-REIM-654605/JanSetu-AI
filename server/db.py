@@ -203,8 +203,14 @@ class Database:
 
     def __init__(self, settings: Settings) -> None:
         self.settings = settings
-        self.use_postgres = bool(settings.database_url and psycopg is not None)
-        self.backend_name = "supabase_postgresql" if self.use_postgres else "local_sqlite_demo"
+        self.database_url_configured = bool(settings.database_url)
+self.postgres_driver_available = psycopg is not None
+
+self.use_postgres = bool(
+    self.database_url_configured and self.postgres_driver_available
+)
+
+self.backend_name = "supabase_postgresql" if self.use_postgres else "local_sqlite_demo"
         if not self.use_postgres:
             settings.db_path.parent.mkdir(parents=True, exist_ok=True)
         settings.upload_dir.mkdir(parents=True, exist_ok=True)
