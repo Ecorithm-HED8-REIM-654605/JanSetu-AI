@@ -1,8 +1,8 @@
-"""Supabase PostgreSQL schema for JanSetu AI.
+--Supabase PostgreSQL schema for JanSetu AI.
 
-Run this script in the Supabase SQL Editor (or via psql) to provision all tables,
-foreign keys, check constraints, and indexes for production deployment.
-"""
+--Run this script in the Supabase SQL Editor (or via psql) to provision all tables,
+--foreign keys, check constraints, and indexes for production deployment.
+
 
 CREATE EXTENSION IF NOT EXISTS pgcrypto;
 
